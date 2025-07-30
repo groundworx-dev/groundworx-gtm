@@ -1,0 +1,66 @@
+# Copyright (C) 2025 Johanne Courtright
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Groundworx Google Tag Manager 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/groundworx-gtm\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2025-07-30T20:27:08+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: groundworx-gtm\n"
+
+#. Plugin Name of the plugin
+#: groundworx-gtm.php
+msgid "Groundworx Google Tag Manager"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: groundworx-gtm.php
+msgid "https://wordpress.org/plugins/groundworx-gtm"
+msgstr ""
+
+#. Description of the plugin
+#: groundworx-gtm.php
+msgid "Adds Google Tag Manager to your site using native WordPress hooks. Lets you exclude tracking for specific user roles."
+msgstr ""
+
+#. Author of the plugin
+#: groundworx-gtm.php
+msgid "Johanne Courtright"
+msgstr ""
+
+#. Author URI of the plugin
+#: groundworx-gtm.php
+msgid "https://groundworx.dev"
+msgstr ""
+
+#: groundworx-gtm.php:46
+msgid "Groundworx Google Tag Manager Settings"
+msgstr ""
+
+#: groundworx-gtm.php:48
+msgid "GTM ID"
+msgstr ""
+
+#: groundworx-gtm.php:49
+msgid "Exclude Roles from Tracking"
+msgstr ""
+
+#: groundworx-gtm.php:53
+msgid "Enter your GTM container ID and specify which user roles should be excluded from tracking."
+msgstr ""
+
+#: groundworx-gtm.php:130
+msgid "Groundworx GTM Warning:"
+msgstr ""
+
+#. translators: 1: wp_body_open(), 2: <noscript>, 3: wp_body_open(), 4: <body>
+#: groundworx-gtm.php:133
+#, php-format
+msgid "Your active theme does not call %1$s. The %2$s GTM fallback may not be injected properly. Please ensure your theme includes %3$s right after the opening %4$s tag."
+msgstr ""
