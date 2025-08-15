@@ -1,4 +1,4 @@
-# Groundworx Google Tag Manager
+# Groundworx GTM – Simple Insert for Google Tag Manager
 
 [Website](https://groundworx.dev) • [Plugin Repo](https://github.com/groundworx-dev/groundworx-gtm) • [License: GPLv2 or later](https://www.gnu.org/licenses/gpl-2.0.html)  
 [![Support on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20Groundworx-ff5f5f?logo=ko-fi&logoColor=white&style=flat-square)](https://ko-fi.com/groundworx)
@@ -20,6 +20,25 @@ It uses core WordPress hooks like `wp_head` and `wp_body_open`, ensuring compati
 - Injects GTM scripts in the proper locations (`<head>` and after `<body>`)
 - Option to disable tracking for logged-in users, by user role
 - No ads, no tracking — just works
+
+---
+
+## External services
+
+This plugin relies on the following third-party service:
+
+**Google Tag Manager (GTM)**  
+- **Purpose:** Load your GTM container so you can manage analytics/marketing tags from GTM.  
+- **When it runs:** Only when a valid GTM Container ID (e.g., `GTM-XXXXXXX`) is saved in the plugin settings and output is enabled.  
+- **What is sent and where:** The plugin outputs the standard GTM bootstrap script and a `<noscript>` iframe. The visitor’s browser then requests:  
+  - `https://www.googletagmanager.com/gtm.js`  
+  - `https://www.googletagmanager.com/ns.html`  
+  These requests send standard browser metadata (IP address, user agent, referrer, page URL) to Google to serve these files.  
+- **Scope:** Front-end pages only. The plugin does not transmit admin data.  
+- **Policies:**  
+  - [Google Tag Manager Terms of Service](https://marketingplatform.google.com/about/analytics/terms/tag-manager/)  
+  - [Google Privacy Policy](https://policies.google.com/privacy)  
+- **Data stored by this plugin:** None. The plugin does not log, transmit, or store visitor data in WordPress.
 
 ---
 

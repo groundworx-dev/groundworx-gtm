@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: Groundworx Google Tag Manager
+ * Plugin Name: Groundworx GTM
  * Description: Adds Google Tag Manager to your site using native WordPress hooks. Lets you exclude tracking for specific user roles.
  * Version: 1.0.0
  * Plugin URI: https://wordpress.org/plugins/groundworx-gtm

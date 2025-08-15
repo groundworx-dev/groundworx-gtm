@@ -1,4 +1,4 @@
-=== Groundworx Google Tag Manager ===
+=== Groundworx GTM – Simple Insert for Google Tag Manager ===
 Contributors: alexandrie
 Plugin URI: https://wordpress.org/plugins/groundworx-gtm
 Author URI: https://groundworx.dev
@@ -31,6 +31,23 @@ Features:
 2. Activate the plugin.
 3. Go to Settings > Groundworx GTM and enter your GTM ID.
 4. Optionally choose user roles to exclude from GTM injection.
+
+= External services =
+
+This plugin relies on the following third-party service:
+
+**Google Tag Manager (GTM)**  
+• **Purpose:** Loads your GTM container so you can manage analytics/marketing tags from GTM.  
+• **When it runs:** Only when a valid GTM Container ID (e.g., GTM-XXXXXXX) is saved in the plugin settings and output is enabled. If no ID is set or output is disabled, nothing is loaded.  
+• **What is sent and where:** The plugin outputs the standard GTM bootstrap script and a `<noscript>` iframe. The visitor’s browser then requests:  
+  – `https://www.googletagmanager.com/gtm.js`  
+  – `https://www.googletagmanager.com/ns.html`  
+  These requests send standard browser metadata (IP, user agent, referrer, page URL) to Google to serve the files.  
+• **Scope:** Front-end pages only. The plugin does not transmit admin data.  
+• **Policies:**  
+  – [Google Tag Manager Terms of Service](https://marketingplatform.google.com/about/analytics/terms/tag-manager/)  
+  – [Google Privacy Policy](https://policies.google.com/privacy)  
+• **Data stored by this plugin:** None. The plugin does not log, transmit, or store visitor data in WordPress.
 
 == Frequently Asked Questions ==
 
