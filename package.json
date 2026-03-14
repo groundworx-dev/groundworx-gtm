@@ -1,0 +1,13 @@
+{
+  "name": "groundworx-gtm",
+  "version": "1.1.0",
+  "scripts": {
+    "start": "wp-scripts start --progress",
+    "build": "wp-scripts build --progress",
+    "zip": "zip -r groundworx-gtm.zip . -x \"node_modules/*\" -x \"src/*\" -x \"webpack.config.js\" -x \"package.json\" -x \"package-lock.json\" -x \".git/*\" -x \".DS_Store\" -x \"README.md\" -x \".gitignore\""
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^31.1.0",
+    "sass": "^1.86.3"
+  }
+}

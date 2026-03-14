@@ -1,0 +1,49 @@
+/**
+ * GTM Admin Settings
+ *
+ * All selectors scoped under .gwx-gtm-admin-settings
+ */
+#groundworx-gtm-settings {
+	max-width: 800px;
+}
+.gwx-gtm-admin-settings {
+	margin: 20px auto;
+
+	.components-panel {
+		background: #fff;
+		border: 1px solid #ddd;
+		border-radius: 4px;
+	}
+
+	.components-panel__body-title {
+		button {
+			font-size: 14px;
+			font-weight: 600;
+		}
+	}
+
+	.components-panel__row {
+		margin-bottom: 0;
+		padding: 16px 0;
+	}
+
+	.components-text-control__input {
+		width: 100%;
+	}
+
+	// Loading state
+	&--loading {
+		display: flex;
+		justify-content: center;
+		padding: 40px;
+	}
+
+	// Save footer
+	&__footer {
+		margin-top: 16px;
+		padding: 16px;
+		background: #f7fafc;
+		border: 1px solid #ddd;
+		border-radius: 4px;
+	}
+}

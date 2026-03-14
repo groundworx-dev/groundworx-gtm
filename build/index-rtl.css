@@ -1,0 +1,42 @@
+/*!************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/admin/settings.scss ***!
+  \************************************************************************************************************************************************************************************************************************************************/
+/**
+ * GTM Admin Settings
+ *
+ * All selectors scoped under .gwx-gtm-admin-settings
+ */
+#groundworx-gtm-settings {
+  max-width: 800px;
+}
+.gwx-gtm-admin-settings {
+  margin: 20px auto;
+}
+.gwx-gtm-admin-settings .components-panel {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+.gwx-gtm-admin-settings .components-panel__body-title button {
+  font-size: 14px;
+  font-weight: 600;
+}
+.gwx-gtm-admin-settings .components-panel__row {
+  margin-bottom: 0;
+  padding: 16px 0;
+}
+.gwx-gtm-admin-settings .components-text-control__input {
+  width: 100%;
+}
+.gwx-gtm-admin-settings--loading {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+.gwx-gtm-admin-settings__footer {
+  margin-top: 16px;
+  padding: 16px;
+  background: #f7fafc;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}

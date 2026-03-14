@@ -12,7 +12,7 @@ Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Cleanly inject Google Tag Manager (GTM) into your site using WordPress-native hooks. No bloat, no tracking for selected user roles, and theme support detection included.
+Cleanly inject Google Tag Manager (GTM) into your site using WordPress-native hooks. No tracking for selected user roles.
 
 == Description ==
 
